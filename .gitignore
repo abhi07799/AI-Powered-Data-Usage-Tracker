@@ -1,0 +1,32 @@
+
+# IntelliJ IDEA
+.idea/
+
+# Java / Maven build folders
+**/target/
+
+**/.gitignore
+
+# Gradle build folders
+**/build/
+**/.gradle/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code (optional)
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files (if containing secrets)
+.env
+.env.*
+
